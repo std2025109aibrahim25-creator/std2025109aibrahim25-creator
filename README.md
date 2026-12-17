@@ -12,13 +12,6 @@
 
 ---
 
-### 🚀 Featured Projects
-- **بوابة البورت (Port Gate)** — Tourism & content management system (PHP & MySQL).
-- **عثمان بامكار للدقيق** — Inventory, sales, and debt-tracking web system.
-- **Digital Image Processing** — Histogram tools implemented in MATLAB & Python.
-
----
-
 ### 🧰 Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
